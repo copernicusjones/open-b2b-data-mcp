@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "open-b2b-data-apify": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@apify/actors-mcp-server",
+        "--actors",
+        "cherished_denizen/multi-ats-jobs-scraper,cherished_denizen/enterprise-ats-jobs-scraper,cherished_denizen/remote-tech-jobs-aggregator,cherished_denizen/us-data-breach-intel-domain-resolver,cherished_denizen/preopening-hospitality-liquor-leads"
+      ],
+      "env": {
+        "APIFY_TOKEN": "YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}
